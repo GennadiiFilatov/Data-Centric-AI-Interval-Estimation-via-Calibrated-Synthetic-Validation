@@ -1,0 +1,7 @@
+{
+  "dataset": "heart_disease",
+  "method": "tvae",
+  "timestamp": "20260109_034335",
+  "model_class": "TVAESynthesizer",
+  "tune_info": {}
+}

@@ -1,0 +1,7 @@
+{
+  "dataset": "heart_disease",
+  "method": "ctgan",
+  "timestamp": "20260108_043546",
+  "model_class": "CTGANSynthesizer",
+  "tune_info": {}
+}

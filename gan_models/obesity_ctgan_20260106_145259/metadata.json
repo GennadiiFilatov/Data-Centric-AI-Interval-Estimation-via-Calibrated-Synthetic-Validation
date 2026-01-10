@@ -1,0 +1,7 @@
+{
+  "dataset": "obesity",
+  "method": "ctgan",
+  "timestamp": "20260106_145259",
+  "model_class": "CTGANSynthesizer",
+  "tune_info": {}
+}

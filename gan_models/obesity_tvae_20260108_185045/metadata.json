@@ -1,0 +1,7 @@
+{
+  "dataset": "obesity",
+  "method": "tvae",
+  "timestamp": "20260108_185045",
+  "model_class": "TVAESynthesizer",
+  "tune_info": {}
+}

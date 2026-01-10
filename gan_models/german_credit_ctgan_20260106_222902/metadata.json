@@ -1,0 +1,7 @@
+{
+  "dataset": "german_credit",
+  "method": "ctgan",
+  "timestamp": "20260106_222902",
+  "model_class": "CTGANSynthesizer",
+  "tune_info": {}
+}

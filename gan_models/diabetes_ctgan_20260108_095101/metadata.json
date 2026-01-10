@@ -1,0 +1,7 @@
+{
+  "dataset": "diabetes",
+  "method": "ctgan",
+  "timestamp": "20260108_095101",
+  "model_class": "CTGANSynthesizer",
+  "tune_info": {}
+}

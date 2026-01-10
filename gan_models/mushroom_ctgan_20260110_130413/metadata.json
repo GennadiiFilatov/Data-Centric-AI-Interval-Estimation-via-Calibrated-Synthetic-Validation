@@ -1,0 +1,7 @@
+{
+  "dataset": "mushroom",
+  "method": "ctgan",
+  "timestamp": "20260110_130413",
+  "model_class": "CTGANSynthesizer",
+  "tune_info": {}
+}

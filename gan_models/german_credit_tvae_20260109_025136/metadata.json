@@ -1,0 +1,7 @@
+{
+  "dataset": "german_credit",
+  "method": "tvae",
+  "timestamp": "20260109_025136",
+  "model_class": "TVAESynthesizer",
+  "tune_info": {}
+}

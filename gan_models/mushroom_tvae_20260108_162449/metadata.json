@@ -1,0 +1,7 @@
+{
+  "dataset": "mushroom",
+  "method": "tvae",
+  "timestamp": "20260108_162449",
+  "model_class": "TVAESynthesizer",
+  "tune_info": {}
+}
